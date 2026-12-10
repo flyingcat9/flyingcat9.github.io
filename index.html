@@ -4,8 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Developer Portfolio</title>
+    <link rel="stylesheet" href="./nav.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet"
+/>
   </head>
+
   <body>
-    <div id="root"></div>
+    <nav>
+      <button onclick="showTab('home')">Home</button>
+      <button onclick="showTab('projects')">Projects</button>
+      <button onclick="showTab('about')">About</button>
+    </nav>
+    <main>
+      <section id="home" class="tab">
+        <h1>Hello, I am Li Min! </h1>
+        <p> This website is a work in progress.</p>
+      </section>
+
+      <section id="projects" class="tab" hidden>
+        <h1>Projects</h1>
+        <p>Projects coming soon...</p>
+      </section>
+
+      <section id="about" class="tab" hidden>
+        <h1>About Me</h1>
+        <p>More information coming soon.</p>
+      </section>
+
+      <script>
+        function showTab(tabName) {
+          document.querySelectorAll('.tab').forEach(tab => {
+            tab.hidden = tab.id !== tabName;
+          });
+        }
+      </script>
+    </main>
   </body>
 </html>
