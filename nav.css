@@ -35,15 +35,10 @@ h1 {
 }
 
 body {
-  margin: 0;
-  min-height: 100vh;
-  font-family: "Dancing Script", cursive;
-
   background-image: url("./images/background.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  background-attachment: fixed;
 }
 
 main {
